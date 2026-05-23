@@ -1,0 +1,10 @@
+.vs/
+*.ipch
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
